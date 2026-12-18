@@ -24,7 +24,6 @@ I'm a final-year IT engineering student focused on building practical software e
 - [Split-wise](https://github.com/Mayank-2027/Split-wise)
 - [Major-project](https://github.com/Mayank-2027/Major-project)
 
-### Find me
-- GitHub: [@Mayank-2027](https://github.com/Mayank-2027)
+
 
 I'm continuously learning, building, and improving through hands-on projects.
