@@ -1,29 +1,27 @@
-# Hi, I'm Mayank Chandravanshi 👋
+# Mayank Chandravanshi
 
-**Aspiring Software Developer | Backend Development | JavaScript & Node.js**
+**Aspiring Software Developer | Backend & Full-Stack Development | JavaScript, Node.js**
 
-I'm a final-year IT engineering student focused on building practical software engineering skills and developing reliable backend applications.
+I'm an IT engineering student focused on backend development and building practical web applications. I enjoy working with JavaScript, Node.js, Express, React, and databases, while strengthening my understanding of software architecture and system design.
 
-### What I'm focusing on
-- Backend development with **Node.js** and **Express**
-- Building and understanding **REST APIs**, authentication, and application architecture
-- Working with **MongoDB** and strengthening my **SQL / PostgreSQL** skills
-- Learning **system design**, cloud fundamentals, and scalable application development
+## Technical focus
 
-### Technologies
-- **Languages:** JavaScript
-- **Backend:** Node.js, Express.js
-- **Frontend:** React
-- **Databases:** MongoDB; learning PostgreSQL
-- **Tools:** Git, GitHub
+- **Languages:** JavaScript, Java
+- **Backend:** Node.js, Express.js, REST APIs, authentication
+- **Frontend:** React, HTML, CSS
+- **Databases:** MongoDB, SQL; currently strengthening PostgreSQL
+- **Tools:** Git, GitHub, Postman
 
-### Selected projects
-- [Campus-Olx](https://github.com/Mayank-2027/Campus-Olx)
-- [Notes-App](https://github.com/Mayank-2027/Notes-App)
-- [Chat-App](https://github.com/Mayank-2027/Chat-App-)
-- [Split-wise](https://github.com/Mayank-2027/Split-wise)
-- [Major-project](https://github.com/Mayank-2027/Major-project)
+## Selected projects
 
+- **[Campus OLX](https://github.com/Mayank-2027/Campus-Olx)** — A campus-focused marketplace application.
+- **[Chat App](https://github.com/Mayank-2027/Chat-App-)** — A real-time chat application.
 
+## Currently learning
 
-I'm continuously learning, building, and improving through hands-on projects.
+Backend engineering practices, database design, system design, and cloud fundamentals.
+
+## Connect
+
+- **GitHub:** [Mayank-2027](https://github.com/Mayank-2027)
+- **Portfolio:** Add your live portfolio URL here.
