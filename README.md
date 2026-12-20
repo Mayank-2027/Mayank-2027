@@ -24,4 +24,3 @@ Backend engineering practices, database design, system design, and cloud fundame
 ## Connect
 
 - **GitHub:** [Mayank-2027](https://github.com/Mayank-2027)
-- **Portfolio:** Add your live portfolio URL here.
